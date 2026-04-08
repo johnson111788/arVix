@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+*.pyc
+__pycache__/
+*.egg-info/
+.env
+venv/
+pipeline/models/
+pipeline/raw_data/
+pipeline/embeddings/
+.DS_Store
+*.log
+*.png
+*.jpg
