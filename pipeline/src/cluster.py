@@ -352,20 +352,7 @@ def generate_output(
 
                 bucket_data["clusters"][level_name] = level_clusters
 
-            # Save papers for this bucket (minimal data to keep file small)
-            bucket_data["papers"] = [
-                {
-                    "id": p["id"],
-                    "title": p["title"],
-                    "x": p["x"],
-                    "y": p["y"],
-                    "L0": p["L0"],
-                    "L1": p["L1"],
-                    "L2": p["L2"],
-                }
-                for p in bucket_papers
-            ]
-
+            # No individual paper data in bucket files (方案 B: on-demand loading)
             out_path = gran_dir / f"{bucket_key}.json"
             with open(out_path, "w") as f:
                 json.dump(bucket_data, f)
